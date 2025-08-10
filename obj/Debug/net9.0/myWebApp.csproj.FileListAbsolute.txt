@@ -94,3 +94,4 @@ c:\Users\Usuario\myWebApp\obj\Debug\net9.0\refint\myWebApp.dll
 c:\Users\Usuario\myWebApp\obj\Debug\net9.0\myWebApp.pdb
 c:\Users\Usuario\myWebApp\obj\Debug\net9.0\myWebApp.genruntimeconfig.cache
 c:\Users\Usuario\myWebApp\obj\Debug\net9.0\ref\myWebApp.dll
+c:\Users\Usuario\myWebApp\obj\Debug\net9.0\myWebApp.sourcelink.json
